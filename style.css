@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: poppins,sans-serif;
+}
+/* body{
+    padding: 0 70px;
+} */
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    backdrop-filter: blur(10);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+     background-color: rgba(211, 204, 204, 0.329);
+     height:59px;
+}
+.logo{
+    border-radius: 10px;
+    background: linear-gradient(rgb(57, 57, 205),rgb(128, 128, 217));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    color: white;
+   
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    font-size: small;
+    font-weight: bold;
+}
+.logo1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+.text{
+    font-size: xx-small;
+}
+a{
+ text-decoration: none;
+ color: #000;
+}
+
+.Acceuil{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 80px;
+    box-shadow: 0 0 3px;
+    padding: 15px;
+    border-radius: 15px;
+}
+.part1, .part2{
+    height: 500px;
+
+
+}
+
+.but0{
+    margin: 20px 0 10px 0;
+    border-radius: 10px;
+    padding: 8px;
+    border: none;
+}
+.text1{
+    font-size: small;
+}
+.carre0{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    height: 70px;
+    gap: 30px;
+    margin-top: 15px;
+}
+.carre{
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10px;
+    box-shadow: 0 0 1px;
+}
+.but1{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+}
+.but2{
+    margin-left: 10px;
+}
+.but11{
+    background: linear-gradient(rgb(57, 57, 205),rgb(128, 128, 217));
+}
+.part2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.photo{
+    border-radius: 10px;
+    height: 300px;
+    width:300px;
+    box-shadow: 4px 3px 5px 0.12px rgba(128, 128, 128, 0.142);
+    position: relative;
+    background-image:url("./photosite/Capture\ d\'écran\ 2026-01-05\ 210028.png");
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.photo:hover, .prof:hover, .photo1:hover{
+    transform: scale(1.095);
+}
+.butpart2{
+   box-shadow: 0 0 1px;
+   background-color: rgba(211, 204, 204, 0.575);
+   width: 150px;
+   height: 50px;
+   border-radius: 10px;
+   position: absolute;
+   padding: 5px;
+}
+.but22{ 
+    transform: translateY(230px) translateX(106%);
+}
+.but21{
+    transform: translateY(10px) translateX(-10px);
+}
+.containt1{
+    width: fit-content;
+   box-shadow: 0 0 1px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+.car{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+.car00{
+    box-shadow: 0 0 1px;
+    border-radius: 15px;
+    padding: 10px;
+    height: 100px;
+}
+li:hover{
+    transform: scale(1.1);
+}
+.but1:focus{
+    transform: scale(0.95);
+    background: linear-gradient(to right,rgba(56, 109, 223, 0.397),rgba(238, 163, 163, 0.352));
+    color: white;
+}
+.texte{
+    margin-top: 40px;
+}
+.text{
+    font-size: xx-small;
+}
+header .fa-bars{
+    display: none;
+}
+
+.containt_photo{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    grid-template-rows: 250px 250px;
+    margin-top: 15px;
+   
+}
+.photo1{
+    border-radius: 15px;
+    box-shadow: 0 0 2px;
+}
+.image{
+    width:100%;  
+    height:130px;
+    border-radius: 15px 15px 0 0;
+}
+.prof1{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    margin: 15px;
+}
+.prof{
+    box-shadow: 0 0 2px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+.contact{
+    box-shadow: 0 0 3px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    padding: 30px;
+    line-height: 40px;
+    border-radius: 20px;
+    background: linear-gradient(to right,rgb(10, 10, 171),rgb(128, 128, 235));
+    color: white;
+}
+.cont-tex{
+    text-align: center;
+}
+.phot21{
+padding: 14px;
+}
+.but12, .but11{
+    background: linear-gradient(to right,rgb(47, 47, 255),rgb(152, 152, 251));
+    color: white;
+}
+
+.but3, .but4{
+    font-weight: bold;
+}
+.titl{
+    margin-left: 10px;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    background-color: rgba(118, 118, 225, 0.331);
+    border-radius: 50%;
+}
+.dot0{
+    display: flex;
+    width: 80px;
+    justify-content: center;
+    gap: 8px;
+    margin: 17px auto;
+}
+.foot{
+    border-radius: 12px;
+    box-shadow: 0 0 1px;
+    padding: 13px;
+    display: flex;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+@media(max-width:720px){
+    ul{
+        display:none;
+    }
+    header .fa-bars{
+        display: block !important;
+    }
+    .Acceuil{
+      grid-template-columns: repeat(1,1fr);
+      box-shadow: none;
+    }
+    .part1{
+        /* box-shadow: 0 0 10px black; */
+        border-radius: 15px;
+        padding: 20px;
+    }
+    .titre{
+        font-size: 1.3rem;
+    }
+    .text1{
+     font-size: 0.70rem;
+    }
+    .but0{
+        font-size: 0.70rem;
+
+    }
+    .carre0{
+        grid-template-columns: repeat(1,1fr);
+        gap: 10px;
+        height: 200px;
+        margin-top: 20px;
+    }
+    .carre{
+        box-shadow: 0 0 3px;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .ABC{
+        box-shadow: 0 0 2px;
+        padding: 15px;
+        border-radius: 10px;
+    }
+    .but4{
+        width: 100%;
+        font-size: 1rem;
+        font-weight: 700;
+    }
+    .but2{
+        margin-left:0;
+    }
+    .photo{
+        margin-top: 209px;
+          height: 300px;
+          width: 300px;
+          
+    }
+    .car{
+        grid-template-columns:1fr;
+        margin: 15px 35px;
+    }
+    .car00{
+        box-shadow: 0 0 3px;
+    }
+    .containt_photo{
+        grid-template-columns:1fr;
+        padding: 0 40px;
+    }
+    .TITRE{
+        margin-top:70px ;
+    }
+    .but22{ 
+    transform: translateY(240px) translateX(120%);
+    padding:15px  25px;
+    }
+   .but21{
+    transform: translateY(10px) translateX(-20px);
+    padding:15px  25px;
+   }
+   .photo1{
+    padding: 7px;
+   }
+   .prof1{
+    grid-template-columns: 1fr;
+     padding: 0 40px;
+   }
+   .text1{
+    font-size: 0.70rem;
+   }
+  .cont-but{
+    display: flex;
+    flex-direction: column;
+  }
+  .but1{
+    font-size: 1rem;
+  }
+  .contact{
+    margin: 0 45px;
+  }
+  .foot{
+    margin: 0 40px;
+  }
+
+}
